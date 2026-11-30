@@ -1,6 +1,6 @@
 # Meizu StarV View — Pocket XR 3DoF 空间桌面适配版
 
-本项目为 **星纪魅族 StarV View** AR 眼镜提供 **3DoF 空间悬停桌面** 与 **3D 观影适配**，基于开源项目 [Pocket XR](https://github.com/pocket-xr/pocket-xr)（GPL-3.0）修改编译。
+本项目为 **星纪魅族 StarV View** AR 眼镜提供 **3DoF 空间悬停桌面**，基于开源项目 [Pocket XR](https://github.com/pocket-xr/pocket-xr)（GPL-3.0）修改编译。
 
 > **致谢与声明**：本项目由 **Google Gemini** 协助完成开发、调试与编译。
 
@@ -10,7 +10,6 @@
 
 ## ✨ 功能特性
 - **原生 3DoF 头部追踪**：支持悬停模式、平滑跟随与自动静态零偏校准，画面稳定不漂移。
-- **3D 模式自动跟随**：开启 StarV View 眼镜自身 3D 模式后，Pocket XR 自动切换双目立体渲染；关闭眼镜 3D 自动恢复全宽 2D。
 - **多窗口空间桌面 + 手机触控板/飞鼠**：支持在 3D 空间中悬停运行任意安卓 App（浏览器、B站、爱优腾、VLC 等）。
 
 ---
